@@ -5,6 +5,7 @@ Please read the [contribute](#contribute) section if you would like to add your 
 |--------|----------------------|----------------|--------|----------|
 | [suzu](https://devices.ubuntu-touch.io/device/suzu/) | OTA-18 | `75deea9` | :heavy_check_mark: | [@timsueberkrueb](https://github.com/timsueberkrueb) |
 | [hammerhead](https://devices.ubuntu-touch.io/device/hammerhead/) | OTA-18 | `75deea9` | :heavy_check_mark: | [@timsueberkrueb](https://github.com/timsueberkrueb) |
+| [pinephone](https://devices.ubuntu-touch.io/device/pinephone/) | dev channel `2021-08-25/2` | `75deea9` | :heavy_check_mark: | [@timsueberkrueb](https://github.com/timsueberkrueb) |
 
 
 ## Legend
