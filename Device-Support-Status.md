@@ -3,7 +3,9 @@ Please read the [contribute](#contribute) section if you would like to add your 
 
 | Device | Ubuntu touch version | Webber version | Status | Reporter |
 |--------|----------------------|----------------|--------|----------|
-| [suzu](https://devices.ubuntu-touch.io/device/suzu/) | OTA-18 | `da20d7f` | :heavy_check_mark: | [@timsueberkrueb](https://github.com/timsueberkrueb) |
+| [suzu](https://devices.ubuntu-touch.io/device/suzu/) | OTA-18 | `75deea9` | :heavy_check_mark: | [@timsueberkrueb](https://github.com/timsueberkrueb) |
+| [hammerhead](https://devices.ubuntu-touch.io/device/hammerhead/) | OTA-18 | `75deea9` | :heavy_check_mark: | [@timsueberkrueb](https://github.com/timsueberkrueb) |
+
 
 ## Legend
 
