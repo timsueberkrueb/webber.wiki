@@ -5,7 +5,7 @@ Please read the [contribute](#contribute) section if you would like to add your 
 |--------|----------------------|----------------|--------|----------|
 | [suzu](https://devices.ubuntu-touch.io/device/suzu/) | OTA-18 | `v0.6.0-rc.1` | :heavy_check_mark: | [@timsueberkrueb](https://github.com/timsueberkrueb) |
 | [hammerhead](https://devices.ubuntu-touch.io/device/hammerhead/) | OTA-18 | `v0.6.0-rc.1` | :heavy_check_mark: | [@timsueberkrueb](https://github.com/timsueberkrueb) |
-| [pinephone](https://devices.ubuntu-touch.io/device/pinephone/) | dev channel `2021-08-25/2` | `75deea9` | :heavy_check_mark: | [@timsueberkrueb](https://github.com/timsueberkrueb) |
+| [pinephone](https://devices.ubuntu-touch.io/device/pinephone/) | dev channel `2021-08-25/2` | `v0.6.0-rc.1` | :warning: | [@timsueberkrueb](https://github.com/timsueberkrueb) |
 
 
 ## Legend
@@ -21,6 +21,16 @@ Please read the [contribute](#contribute) section if you would like to add your 
 ## Device-specific Issues
 
 This section contains detailed information for each device where Webber has some device-specific issues.
+
+### Pinephone
+
+**Issue description:** Websites display in desktop mode regardless of which options are selected in Webber
+
+**Reason:** **TODO**
+
+**Workarounds:** N/A
+
+**Links:** N/A
 
 ### Example device
 
