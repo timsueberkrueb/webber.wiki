@@ -22,6 +22,8 @@ Please read the [contribute](#contribute) section if you would like to add your 
 
 This section contains detailed information for each device where Webber has some device-specific issues.
 
+---
+
 ### Pinephone
 
 **Issue description:** Websites display in desktop mode regardless of which options are selected in Webber
@@ -31,6 +33,8 @@ This section contains detailed information for each device where Webber has some
 **Workarounds:** N/A
 
 **Links:** N/A
+
+---
 
 ### Example device
 
@@ -43,6 +47,8 @@ This section contains detailed information for each device where Webber has some
 **Links:**
 
 * A list of relevant links (e.g. relevant upstream bug report)
+
+---
 
 ## Contribute
 
